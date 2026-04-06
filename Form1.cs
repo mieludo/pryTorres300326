@@ -13,6 +13,7 @@ namespace pryTorres300326
 {
     public partial class frmCafe : Form
     {
+        int contador = 0;
         public frmCafe()
         {
             InitializeComponent();
@@ -25,6 +26,11 @@ namespace pryTorres300326
             
 
 
+        }
+
+        private void btnIngresar_Click(object sender, EventArgs e)
+        {
+            contador++; btnIngresar.Text = contador.ToString();
         }
     }
 }
